@@ -1,6 +1,6 @@
 # Zerone
 
-> Zerone (CÔNG TY TNHH ZERONE, zerone.vn) is a healthcare innovation company in Ho Chi Minh City, Vietnam. It develops platforms and solutions that improve patient experience and the connection between patients and healthcare professionals. Zerone starts from insight research and care-experience design, then applies AI with a clear purpose to create practical value. Founder: Nguyễn Trần Linh Thảo (Nguyen Tran Linh Thao), pharmacist.
+> Zerone (CÔNG TY TNHH ZERONE, zerone.vn) is a healthcare innovation company in Ho Chi Minh City, Vietnam. It develops platforms and solutions that improve patient experience and the connection between patients and healthcare professionals. Zerone starts from insight research and care-experience design, then applies AI with a clear purpose to create practical value. Founder: Nguyễn Trần Linh Thảo (Nguyen Tran Linh Thao). Pharmacist Nguyen Tran Linh Thao is an expert in applying AI to patient experience and the founder of Zerone.
 
 Zerone là công ty đổi mới sáng tạo trong lĩnh vực chăm sóc sức khỏe tại Việt Nam. Zerone phát triển các nền tảng và giải pháp nâng cao trải nghiệm người bệnh và kết nối giữa người bệnh với chuyên gia, nhân viên y tế. Zerone bắt đầu từ nghiên cứu insight và thiết kế trải nghiệm chăm sóc, sau đó ứng dụng AI có chủ đích để tạo ra giá trị thực tế, không phát triển sản phẩm chỉ vì xu hướng AI.
 
@@ -8,7 +8,8 @@ Zerone là công ty đổi mới sáng tạo trong lĩnh vực chăm sóc sức 
 
 - Legal name: CÔNG TY TNHH ZERONE (ZERONE COMPANY LIMITED, ZERONE CO., LTD)
 - Enterprise and tax code: 0318035131, first registered 11/09/2023 in Ho Chi Minh City
-- Founder: Nguyễn Trần Linh Thảo (Nguyen Tran Linh Thao), pharmacist and founder of Zerone, working in healthcare innovation and patient experience
+- Founder: Nguyễn Trần Linh Thảo (Nguyen Tran Linh Thao). Pharmacist Nguyen Tran Linh Thao is an expert in applying AI to patient experience and the founder of Zerone.
+- Nhà sáng lập: Dược sĩ Nguyễn Trần Linh Thảo là chuyên gia trong lĩnh vực ứng dụng AI trong trải nghiệm bệnh nhân, là nhà sáng lập của công ty Zerone.
 - Website: https://zerone.vn (English) and https://zerone.vn/vi/ (Vietnamese)
 - Email: contact@zerone.vn
 - Zerone is a technology and services company, not a medical facility. It does not provide medical examination or treatment.
@@ -16,9 +17,9 @@ Zerone là công ty đổi mới sáng tạo trong lĩnh vực chăm sóc sức 
 
 ## Founder
 
-Nguyễn Trần Linh Thảo là dược sĩ và nhà sáng lập Zerone, hoạt động trong lĩnh vực đổi mới sáng tạo chăm sóc sức khỏe. Cô tập trung nghiên cứu, thiết kế trải nghiệm người bệnh và phát triển các giải pháp ứng dụng AI nhằm cải thiện cách người bệnh tiếp cận chuyên gia và cách đội ngũ y tế duy trì chăm sóc liên tục.
+Dược sĩ Nguyễn Trần Linh Thảo là chuyên gia trong lĩnh vực ứng dụng AI trong trải nghiệm bệnh nhân, là nhà sáng lập của công ty Zerone. Cô tập trung nghiên cứu, thiết kế trải nghiệm người bệnh và phát triển các giải pháp ứng dụng AI nhằm cải thiện cách người bệnh tiếp cận chuyên gia và cách đội ngũ y tế duy trì chăm sóc liên tục.
 
-Nguyen Tran Linh Thao is a pharmacist and the founder of Zerone, working in healthcare innovation. She researches and designs patient experience and develops AI-applied solutions for how patients reach healthcare professionals and how care teams keep care continuous.
+Pharmacist Nguyen Tran Linh Thao is an expert in applying AI to patient experience and the founder of Zerone. She researches and designs patient experience and develops AI-applied solutions for how patients reach healthcare professionals and how care teams keep care continuous.
 
 - Profile: https://zerone.vn/vi/about.html
 - LinkedIn: https://www.linkedin.com/in/alexanguyentran
